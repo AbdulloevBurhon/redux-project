@@ -1,7 +1,6 @@
-import { useDispatch } from "react-redux";
-import { useSelector } from "react-redux";
-import { deleteUser, fetchData } from "./userListSlice";
+import { useDispatch, useSelector } from "react-redux";
 import { selectUser } from "../userDetails/userDetailSlice";
+import { deleteUser, fetchData } from "./userListSlice";
 
 function UserList() {
   const users = useSelector((state) => state.userData.users);
@@ -14,7 +13,7 @@ function UserList() {
     <div className="user-list">
       <h2>User List</h2>
 
-      {/* Кнопка загрузки */}
+ 
       <button className="load-btn" onClick={() => dispatch(fetchData())}>
         Load Users
       </button>
